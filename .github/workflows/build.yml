@@ -18,11 +18,14 @@ jobs:
           java-version: '21'
           distribution: 'temurin'
 
-      - name: Setup Gradle & build
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.12'
+
+      - name: Build JAR
         run: |
-          if [ ! -f "./gradlew" ]; then
-            gradle wrapper --gradle-version 8.12
-          fi
+          gradle wrapper --gradle-version 8.12
           chmod +x ./gradlew
           ./gradlew build --no-daemon
 
