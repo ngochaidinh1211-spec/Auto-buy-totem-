@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "kingmc-autobuy-totem",
+  "version": "${version}",
+  "name": "KingMC AutoBuy Totem",
+  "description": "Meteor addon tự động gõ /shop open gear và mua Totem tới khi kín kho đồ.",
+  "authors": [
+    "CustomAddon"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.example.addon.Addon"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "meteor-client": "*"
+  }
+}
